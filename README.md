@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColor_1=0a0a0a&customColor_2=2563eb&height=180&section=header&text=TaskMaster%20System&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=38" alt="Banner TaskMaster" />
+</p>
+
 # 📋 TaskMaster System
 
 Um gerenciador de tarefas completo, eficiente e desenvolvido inteiramente em **Linguagem C**, projetado para rodar via terminal com persistência de dados em arquivos binários.
