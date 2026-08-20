@@ -11,13 +11,13 @@
 
 ---
 
-## 📋 Sobre o Projeto
+## 📋 Sobre o Projeto TaskMaster System:
 
 O **TaskMaster System** é um gerenciador de tarefas completo, eficiente e desenvolvido inteiramente em **Linguagem C**. Projetado para rodar diretamente via terminal, o sistema conta com persistência robusta de dados em arquivos binários, garantindo que suas informações fiquem seguras e intactas mesmo após fechar a aplicação.
 
 ---
 
-## 🚀 Funcionalidades
+## 🚀 Funcionalidades:
 
 * ➕ **Cadastro de Tarefas:** Adicione títulos descritivos, níveis de prioridade e custos estimados de forma simples.
 * 📂 **Listagem Organizada:** Visualize todas as suas pendências em um formato de tabela estruturado, exibindo status e prioridades claramente.
@@ -27,7 +27,7 @@ O **TaskMaster System** é um gerenciador de tarefas completo, eficiente e desen
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Tecnologias Utilizadas:
 
 * **Linguagem:** C (Padrão C99)
 * **Bibliotecas Padrão:** `stdio.h`, `stdlib.h`, `string.h`
@@ -35,7 +35,7 @@ O **TaskMaster System** é um gerenciador de tarefas completo, eficiente e desen
 
 ---
 
-## ⚙️ Compilação e Execução
+## ⚙️ Compilação e Execução:
 
 Certifique-se de ter o compilador **GCC** instalado em sua máquina antes de prosseguir.
 
